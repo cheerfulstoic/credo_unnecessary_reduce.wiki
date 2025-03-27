@@ -24,4 +24,5 @@ Performance may sometimes be a valid reason for using `Enum.reduce`.  But you sh
 
 To understand use-cases better this repo has some benchmarks under the [benchmarks](https://github.com/cheerfulstoic/credo_unneccesary_reduce/tree/main/benchmarks) directory.
 
-<TODO SUMMARY OF BENCHMARKS SHOULD GO HERE>
+
+`<TODO SUMMARY OF BENCHMARKS SHOULD GO HERE>`
