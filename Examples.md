@@ -11,6 +11,19 @@ Enum.reduce(numbers, [], fn number, result -> [number * 2 | result] end)
 Enum.map(numbers, & &1 * 2)
 ```
 
+## flat_map
+
+```elixir
+Enum.reduce(numbers, [], fn number, result -> [number * 4, number * 2 | result] end)
+|> Enum.reverse()
+```
+
+⬇️ 
+
+```elixir
+Enum.flat_map(numbers, & [&1 * 2, &1 * 4])
+```
+
 ## filter / reject
 
 ```elixir
