@@ -60,3 +60,35 @@ end)
 ```elixir
 Enum.count(numbers, & rem(&1, 2) == 0)
 ```
+
+## any?
+
+```elixir
+Enum.reduce(numbers, false, fn number, result ->
+  result || (rem(number, 2) == 0)
+end)
+```
+
+⬇️ 
+
+```elixir
+Enum.any?(numbers, & rem(&1, 2) == 0)
+```
+
+Not only is the code simpler here, but `Enum.any?` ends early when it's found a result that is truthy.
+
+## all?
+
+```elixir
+Enum.reduce(numbers, true, fn number, result ->
+  result || (rem(number, 2) == 0)
+end)
+```
+
+⬇️ 
+
+```elixir
+Enum.all?(numbers, & rem(&1, 2) == 0)
+```
+
+Not only is the code simpler here, but `Enum.all?` ends early when it's found a result that is falsey.
