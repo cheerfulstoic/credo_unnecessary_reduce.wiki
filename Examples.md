@@ -43,6 +43,54 @@ end)
 Enum.filter(numbers, & rem(&1, 2) == 0)
 ```
 
+## sum / sum_by
+
+```elixir
+Enum.reduce(numbers, 0, fn number, result -> number + result end)
+```
+
+⬇️ 
+
+```elixir
+Enum.sum(numbers)
+```
+
+----
+
+```elixir
+Enum.reduce(numbers, 0, fn number, result -> (number * 2) + result end)
+```
+
+⬇️ 
+
+```elixir
+Enum.sum_by(numbers, & &1 * 2)
+```
+
+## product / product_by
+
+```elixir
+Enum.reduce(numbers, 1, fn number, result -> number * result end)
+```
+
+⬇️ 
+
+```elixir
+Enum.product(numbers)
+```
+
+----
+
+```elixir
+Enum.reduce(numbers, 1, fn number, result -> (number + 2) * result end)
+```
+
+⬇️ 
+
+```elixir
+Enum.product_by(numbers, & &1 + 2)
+```
+
 ## count
 
 ```elixir
