@@ -30,3 +30,33 @@ end)
 Enum.filter(numbers, & rem(&1, 2) == 0)
 ```
 
+## count
+
+```elixir
+Enum.reduce(numbers, 0, fn _, result -> result + 1 end)
+```
+
+⬇️ 
+
+```elixir
+Enum.count(numbers)
+```
+
+----
+
+
+```elixir
+Enum.reduce(numbers, 0, fn number, result ->
+  if rem(number, 2) == 0 do
+    result + 1
+  else
+    result
+  end
+end)
+```
+
+⬇️ 
+
+```elixir
+Enum.count(numbers, & rem(&1, 2) == 0)
+```
