@@ -53,4 +53,17 @@ The maps situation is less clear, with a lot of switching back and forth.  This 
 
 Here the story seems clear that `Enum.any?` holds up quite well for all input sizes.  The `reduce_while` implementation is often better for maps, but not significantly.
 
+### algorithm: filter + map
+
+![visualization-5](https://github.com/user-attachments/assets/878c1ec4-9989-4434-a62a-4843f73cb5cc) ![visualization-6](https://github.com/user-attachments/assets/2f1512b4-896c-447b-b344-0c4b42a14d18)
+
+Here we see that when we need to start piping operations, using the `Stream` module is a strong choice.  But still the difference isn't big until you start getting to larger inputs of integers.
+
+### algorithm: filter + map + any?
+
+![visualization-7](https://github.com/user-attachments/assets/3f4a5c09-6802-448f-9b8b-f9466004edcf) ![visualization-8](https://github.com/user-attachments/assets/01c16c34-637b-47d4-8dbf-db4942f13617)
+
+Here we find the clearest distinctions of all.  When doing a pipeline of operations which end in a reduction to a value, `reduce_while` is the fastest with the `Stream` module providing a decent alternative which is still readable.
+
+
 `<TODO: CONTINUED SUMMARY OF BENCHMARKS SHOULD GO HERE>`
