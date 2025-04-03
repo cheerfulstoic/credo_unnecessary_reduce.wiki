@@ -1,4 +1,4 @@
-## map
+## Enum.map
 
 ```elixir
 Enum.reduce(numbers, [], fn number, result -> [number * 2 | result] end)
@@ -11,7 +11,7 @@ Enum.reduce(numbers, [], fn number, result -> [number * 2 | result] end)
 Enum.map(numbers, & &1 * 2)
 ```
 
-## flat_map
+## Enum.flat_map
 
 ```elixir
 Enum.reduce(numbers, [], fn number, result -> [number * 4, number * 2 | result] end)
@@ -43,7 +43,7 @@ end)
 Enum.filter(numbers, & rem(&1, 2) == 0)
 ```
 
-## sum / sum_by
+## Enum.sum / Enum.sum_by
 
 ```elixir
 Enum.reduce(numbers, 0, fn number, result -> number + result end)
@@ -91,7 +91,7 @@ Enum.reduce(numbers, 1, fn number, result -> (number + 2) * result end)
 Enum.product_by(numbers, & &1 + 2)
 ```
 
-## count
+## Enum.count
 
 ```elixir
 Enum.reduce(numbers, 0, fn _, result -> result + 1 end)
@@ -122,7 +122,7 @@ end)
 Enum.count(numbers, & rem(&1, 2) == 0)
 ```
 
-## any?
+## Enum.any?
 
 ```elixir
 Enum.reduce(numbers, false, fn number, result ->
@@ -138,7 +138,7 @@ Enum.any?(numbers, & rem(&1, 2) == 0)
 
 Not only is the code simpler here, but `Enum.any?` ends early when it's found a result that is truthy.
 
-## all?
+## Enum.all?
 
 ```elixir
 Enum.reduce(numbers, true, fn number, result ->
