@@ -39,7 +39,7 @@ Algorithms are run on **integers** (starting with a range of `1..n`) and **maps*
  * `any?` - Calling `Enum.any?` which will return `true` half-way through
  * `filter+map+any?` - Combination of the three steps above
 
-If you'd like to run these benchmarks yourself you can run `mix run benchmarks/benchmark.exs` and, if you want to see charts, you can use the `run.livemd` LiveBook file.
+If you'd like to run these benchmarks yourself you can run `mix run benchmarks/benchmark.exs` and, if you want to see charts, you can use the `benchmarks/run.livemd` LiveBook file.
 
 ### algorithm: map
 
