@@ -24,5 +24,28 @@ Performance may sometimes be a valid reason for using `Enum.reduce`.  But you sh
 
 To understand use-cases better this repo has some benchmarks under the [benchmarks](https://github.com/cheerfulstoic/credo_unneccesary_reduce/tree/main/benchmarks) directory.
 
+The results of the benchmarks are below.
 
-`<TODO: SUMMARY OF BENCHMARKS SHOULD GO HERE>`
+> [!IMPORTANT]
+> The benchmarks are run with [benchee](https://github.com/bencheeorg/benchee) and the results are shown based off of the "iterations per second", which is just the inverse of how fast each algorithm ran.  Because it is hard to show the scale changes in a chart as the size of the inputs is ramped up, the charts are **normalized** as a percentage of the fastest test for each input size.  So it's **very important** to remember that while one algorithm might be faster for a size of 10, 100, or 1000 elements, the amount of time spent is often **practically the same** between the different algorithms.
+
+You can check out the code for more details, but to summarize:
+
+Algorithms are run on **integers** (starting with a range of `1..n`) and **maps** (a list of maps of size `n`)
+
+ * `map` - Transform every integer/map
+ * `filter` - Reduce the number of elements by half
+ * `filter+map` - Combination of the above
+ * `any?` - Calling `Enum.any?` which will return `true` half-way through
+ * `filter+map+any?` - Combination of the three steps above
+
+### Enum.map
+
+![visualization](https://github.com/user-attachments/assets/6270b0e7-eac0-4619-904e-cf4ceb6fe2b8) ![visualization-2](https://github.com/user-attachments/assets/b32522a9-7bea-41f9-bc34-e7fd6df3422b)
+
+The integers shows `reduce` / `map` as the best options and then gradually switching with `stream` being a better option
+
+The maps situation is less clear, with a lot of switching back and forth.  This is probably due to memory / garbage collection of the larger amount of data being worked with.
+
+
+`<TODO: CONTINUED SUMMARY OF BENCHMARKS SHOULD GO HERE>`
