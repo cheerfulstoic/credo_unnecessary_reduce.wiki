@@ -153,3 +153,18 @@ Enum.all?(numbers, & rem(&1, 2) == 0)
 ```
 
 Not only is the code simpler here, but `Enum.all?` ends early when it's found a result that is falsey.
+
+## Map.new
+
+```elixir
+Enum.reduce(numbers, %{}, fn number, acc ->
+  Map.put(acc, number, number * 2)
+end)
+
+```
+
+⬇️ 
+
+```elixir
+Map.new(numbers, & {&1, &1 * 2})
+```
