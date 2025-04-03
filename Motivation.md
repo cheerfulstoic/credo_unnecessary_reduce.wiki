@@ -64,6 +64,3 @@ Here we see that when we need to start piping operations, using the `Stream` mod
 ![visualization-7](https://github.com/user-attachments/assets/3f4a5c09-6802-448f-9b8b-f9466004edcf) ![visualization-8](https://github.com/user-attachments/assets/01c16c34-637b-47d4-8dbf-db4942f13617)
 
 Here we find the clearest distinctions of all.  When doing a pipeline of operations which end in a reduction to a value, `reduce_while` is the fastest with the `Stream` module providing a decent alternative which is still readable.
-
-
-`<TODO: CONTINUED SUMMARY OF BENCHMARKS SHOULD GO HERE>`
