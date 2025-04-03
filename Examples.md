@@ -24,7 +24,7 @@ Enum.reduce(numbers, [], fn number, result -> [number * 4, number * 2 | result] 
 Enum.flat_map(numbers, & [&1 * 2, &1 * 4])
 ```
 
-## filter / reject
+## Enum.filter / Enum.reject
 
 ```elixir
 Enum.reduce(numbers, [], fn number, result ->
@@ -67,7 +67,7 @@ Enum.reduce(numbers, 0, fn number, result -> (number * 2) + result end)
 Enum.sum_by(numbers, & &1 * 2)
 ```
 
-## product / product_by
+## Enum.product / Enum.product_by
 
 ```elixir
 Enum.reduce(numbers, 1, fn number, result -> number * result end)
