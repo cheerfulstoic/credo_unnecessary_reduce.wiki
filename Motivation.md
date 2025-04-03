@@ -39,7 +39,7 @@ Algorithms are run on **integers** (starting with a range of `1..n`) and **maps*
  * `any?` - Calling `Enum.any?` which will return `true` half-way through
  * `filter+map+any?` - Combination of the three steps above
 
-### Enum.map
+### algorithm: map
 
 ![visualization](https://github.com/user-attachments/assets/6270b0e7-eac0-4619-904e-cf4ceb6fe2b8) ![visualization-2](https://github.com/user-attachments/assets/b32522a9-7bea-41f9-bc34-e7fd6df3422b)
 
