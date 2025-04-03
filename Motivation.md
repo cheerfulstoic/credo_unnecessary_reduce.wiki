@@ -47,5 +47,10 @@ The integers shows `reduce` / `map` as the best options and then gradually switc
 
 The maps situation is less clear, with a lot of switching back and forth.  This is probably due to memory / garbage collection of the larger amount of data being worked with.
 
+### algorithm: any?
+
+![visualization-3](https://github.com/user-attachments/assets/55c2f03d-eb29-4889-bdb1-1e1cf0ea0268) ![visualization-4](https://github.com/user-attachments/assets/872de116-fe78-4666-b298-a92f11cb6fa7)
+
+Here the story seems clear that `Enum.any?` holds up quite well for all input sizes.  The `reduce_while` implementation is often better for maps, but not significantly.
 
 `<TODO: CONTINUED SUMMARY OF BENCHMARKS SHOULD GO HERE>`
