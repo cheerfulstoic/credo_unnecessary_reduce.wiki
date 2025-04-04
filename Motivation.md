@@ -13,10 +13,12 @@ This could be replaced by a simple:
 Enum.map(numbers, & &1 * 2)
 ```
 
+For more, see the [[Examples]] page
+
+## Composability
+ 
 Not only is using `Enum` often more readable but it makes your code more *composable*.  In other words it puts your code into a place where it's easier to see what parts could be split out if needed.
 
-For more, see the [[Examples]] page
- 
 ## Performance
 
 Performance may sometimes be a valid reason for using `Enum.reduce`.  But you should consider two issues:
