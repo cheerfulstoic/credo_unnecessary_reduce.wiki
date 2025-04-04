@@ -13,6 +13,8 @@ This could be replaced by a simple:
 Enum.map(numbers, & &1 * 2)
 ```
 
+Not only is using `Enum` often more readable but it makes your code more *composable*.  In other words it puts your code into a place where it's easier to see what parts could be split out if needed.
+
 For more, see the [[Examples]] page
  
 ## Performance
